@@ -1,0 +1,55 @@
+.projects-page {
+  padding-top: 100px;
+  min-height: 100vh;
+}
+
+.projects-header {
+  padding: 3rem 0 2rem;
+}
+
+.projects-title {
+  font-size: 3rem;
+  font-weight: 800;
+  margin-top: 0.25rem;
+}
+
+.projects-subtitle {
+  color: var(--text-dim);
+  margin-top: 0.5rem;
+  font-size: 1rem;
+}
+
+.filter-tabs {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+  margin-bottom: 2.5rem;
+}
+
+.filter-tab {
+  padding: 0.45rem 1rem;
+  border-radius: 99px;
+  border: 1px solid var(--border);
+  background: transparent;
+  color: var(--text-muted);
+  font-size: 0.82rem;
+  font-family: var(--font-mono);
+  text-transform: capitalize;
+  transition: all 0.2s;
+}
+
+.filter-tab:hover { border-color: #444; color: var(--text); }
+.filter-tab.active { background: var(--accent); border-color: var(--accent); color: #000; font-weight: 600; }
+
+.projects-grid-full {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 1.25rem;
+  padding-bottom: 5rem;
+}
+
+.empty-msg {
+  color: var(--text-muted);
+  font-family: var(--font-mono);
+  padding: 3rem 0;
+}

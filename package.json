@@ -1,0 +1,12 @@
+{
+  "name": "project6-fullstack-portfolio",
+  "version": "1.0.0",
+  "description": "Full Stack Portfolio Website — Project 6",
+  "scripts": {
+    "install:all": "cd backend && npm install && cd ../frontend && npm install",
+    "dev:backend": "cd backend && npm run dev",
+    "dev:frontend": "cd frontend && npm run dev",
+    "seed": "cd backend && node seed.js",
+    "start": "cd backend && npm start"
+  }
+}
